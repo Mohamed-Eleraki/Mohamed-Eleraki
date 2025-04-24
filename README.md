@@ -1,8 +1,8 @@
 ### Hi there 👋
 
 
-- 🔭 I’m currently working on [Terraform Projects](https://github.com/Mohamed-Eleraki/terraform) 
-- 🌱 I’m currently dig deep in AWS, Terraform, Python automation, DevOps tools....
+- 🔭 I’m currently working on [eraXport Project](https://mohamed-eleraki.github.io/eraXplor/) 
+- 🌱 I’m currently digging deep into AWS SDK - Boto3, GCP + Terraform, Python .....
 - 👯 I’m looking to collaborate on DevOps | Automation Projects
 - 📫 How to reach me: https://www.linkedin.com/in/mohamed-el-eraki-8bb5111aa/, Mohamed-ibrahim2021@outlook.com
 
