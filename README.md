@@ -1,64 +1,56 @@
 <div align="center">
 
-# Hi there, I'm Mohamed Eleraki 👋
-### Multi-Cloud & DevOps Engineer, experience in FinTech environments, specializing in cloud platforms, DevOps, IaC, AWS/Azure Python SDKs, and FinOps.☁️
+# Hi there, I'm Mohamed Eraki 👋
+### Multi-Cloud & DevOps Consultant | Platform Engineering & FinOps ☁️
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN_HANDLE)
 [![AWS Community Builder](https://img.shields.io/badge/AWS_Community_Builder-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://aws.amazon.com/developer/community/community-builders/)
-[![X / Twitter](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/YOUR_HANDLE)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![GitHub Followers](https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?label=Follow&style=for-the-badge&logo=github&color=181717)](https://github.com/YOUR_GITHUB_USERNAME)
 
 </div>
 
 ---
 
+### 👨‍💻 About Me
+Multi-Cloud & DevOps Engineer with **7+ years of experience** in enterprise and FinTech environments, specializing in cloud platforms, DevOps, and infrastructure automation with a focus on **FinOps, security, and operational excellence**. I build standardized CI/CD pipelines and Infrastructure-as-Code (IaC) using Terraform, Terragrunt, and AWS/Azure Python SDKs to optimize cost, reliability, and time-to-market.
+
+---
+
 ### 🚀 What I'm Working On
-- 🔭 **Currently leading:** Enterprise multi-cloud infrastructure & CI/CD automation pipelines on **Azure**, **AWS**, and **GitHub Actions**.
-- 🌱 **Currently focusing on:** Cloud FinOps optimization, reusable GitHub composite actions, and scalable Kubernetes architectures.
-- 🛠️ **Building:** Custom Python CLI utilities and Infrastructure-as-Code (IaC) modules to streamline cloud operations.
-- 💬 **Ask me about:** Multi-cloud architecture, Terraform, GitHub Actions, Kubernetes, and FinOps practices.
+- 🔭 **Cloud & Infrastructure Automation:** Provisioning and managing multi-subscription **Azure** and multi-account **AWS** environments (Landing Zones) using **Terraform** and **Terragrunt**.
+- ⚙️ **Platform & CI/CD Engineering:** Designing reusable **Azure DevOps**, **GitHub Actions**, and **AWS CodePipeline** templates, branch governance, and zero-downtime blue/green deployments (Azure Container Apps, Google Cloud Run).
+- 🛡️ **DevSecOps & Compliance:** Integrating SAST/DAST scanning (**Snyk**, **SonarQube**), automated OS/cloud hardening, and **PCI-DSS** compliance controls for financial platforms.
+- 📊 **FinOps & Observability:** Driving cloud cost optimization alongside full-stack monitoring and alerting via **Azure Monitor** and **Log Analytics**.
 
 ---
 
 ### 🛠️ Tech Stack & Tooling
 
-**Cloud & Infrastructure**
+**Cloud Platforms**
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
 ![Microsoft Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat-square&logo=oracle&logoColor=white)
 
-**Automation & Scripting**
+**IaC, Configuration & Containers**
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![Terragrunt](https://img.shields.io/badge/Terragrunt-4B32C3?style=flat-square&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+
+**CI/CD & DevSecOps**
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=flat-square&logo=sonarqube&logoColor=white)
+![Snyk](https://img.shields.io/badge/Snyk-4C4A73?style=flat-square&logo=snyk&logoColor=white)
+
+**Scripting & OS**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
----
-
-### 📊 Live GitHub Status & Activity
-
-<div align="center">
-
-<!-- GitHub Streak Stats -->
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-<br/>
-
-<!-- GitHub Stats & Top Languages -->
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-
-</div>
-
----
-
-### 🏆 Certifications & Recognition
-- 🏅 **AWS Community Builder**
-- 📜 **FinOps Certified Practitioner**
-- ☁️ **Microsoft Certified: DevOps Engineer Expert (AZ-400)**
-- 🌐 **Microsoft Certified: Azure Network Engineer Associate (AZ-700)**
 
 
 
