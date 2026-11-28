@@ -3,7 +3,7 @@
 # Hi there, I'm Mohamed Eraki 👋
 ### Multi-Cloud & DevOps Consultant | Platform Engineering & FinOps ☁️
 
-[![LinkedIn]([https://www.linkedin.com/in/mohamed-el-eraki-8bb5111aa/](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white))]([https://linkedin.com/in/YOUR_LINKEDIN_HANDLE](https://www.linkedin.com/in/mohamed-el-eraki-8bb5111aa/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)]([https://linkedin.com/in/YOUR_LINKEDIN_HANDLE](https://www.linkedin.com/in/mohamed-el-eraki-8bb5111aa/))
 [![Eraki Blog ](https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white)](https://eraki.hashnode.dev/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
 [![GitHub Followers](https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?label=Follow&style=for-the-badge&logo=github&color=181717)](https://github.com/YOUR_GITHUB_USERNAME)
@@ -13,15 +13,7 @@
 ---
 
 ### 👨‍💻 About Me
-Multi-Cloud & DevOps Engineer with **7+ years of experience** in enterprise and FinTech environments, specializing in cloud platforms, DevOps, and infrastructure automation with a focus on **FinOps, security, and operational excellence**. I build standardized CI/CD pipelines and Infrastructure-as-Code (IaC) using Terraform, Terragrunt, and AWS/Azure Python SDKs to optimize cost, reliability, and time-to-market.
-
----
-
-### 🚀 What I'm Working On
-- 🔭 **Cloud & Infrastructure Automation:** Provisioning and managing multi-subscription **Azure** and multi-account **AWS** environments (Landing Zones) using **Terraform** and **Terragrunt**.
-- ⚙️ **Platform & CI/CD Engineering:** Designing reusable **Azure DevOps**, **GitHub Actions**, and **AWS CodePipeline** templates, branch governance, and zero-downtime blue/green deployments (Azure Container Apps, Google Cloud Run).
-- 🛡️ **DevSecOps & Compliance:** Integrating SAST/DAST scanning (**Snyk**, **SonarQube**), automated OS/cloud hardening, and **PCI-DSS** compliance controls for financial platforms.
-- 📊 **FinOps & Observability:** Driving cloud cost optimization alongside full-stack monitoring and alerting via **Azure Monitor** and **Log Analytics**.
+Multi-Cloud & DevOps Engineer with experience in enterprise and FinTech environments, specializing in cloud platforms, DevOps, and infrastructure automation with a focus on **FinOps, security, and operational excellence**. I build standardized CI/CD pipelines and Infrastructure-as-Code (IaC) using Terraform, Terragrunt, and AWS/Azure Python SDKs to optimize cost, reliability, and time-to-market.
 
 ---
 
