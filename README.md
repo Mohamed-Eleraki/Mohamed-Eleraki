@@ -3,8 +3,8 @@
 # Hi there, I'm Mohamed Eraki 👋
 ### Multi-Cloud & DevOps Consultant | Platform Engineering & FinOps ☁️
 
-[![LinkedIn](https://www.linkedin.com/in/mohamed-el-eraki-8bb5111aa/)](https://linkedin.com/in/YOUR_LINKEDIN_HANDLE)
-[![Hashnode](https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white)](https://eraki.hashnode.dev/)
+[![LinkedIn]([https://www.linkedin.com/in/mohamed-el-eraki-8bb5111aa/](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white))]([https://linkedin.com/in/YOUR_LINKEDIN_HANDLE](https://www.linkedin.com/in/mohamed-el-eraki-8bb5111aa/))
+[![Eraki Blog ](https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white)](https://eraki.hashnode.dev/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
 [![GitHub Followers](https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?label=Follow&style=for-the-badge&logo=github&color=181717)](https://github.com/YOUR_GITHUB_USERNAME)
 
