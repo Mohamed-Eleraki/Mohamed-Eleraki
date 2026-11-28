@@ -1,7 +1,7 @@
 <div align="center">
 
 # Hi there, I'm Mohamed Eraki 👋
-### Multi-Cloud & DevOps Consultant | Platform Engineering & FinOps ☁️
+### Multi-Cloud & DevOps Consultant | Platform Engineering ☁️
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-el-eraki-8bb5111aa/)
 [![Eraki Blog](https://img.shields.io/badge/Hashnode-2962FF?style=for-the-badge&logo=hashnode&logoColor=white)](https://eraki.hashnode.dev/)
