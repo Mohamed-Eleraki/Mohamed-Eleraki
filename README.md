@@ -1,3 +1,68 @@
+<div align="center">
+
+# Hi there, I'm Mohamed Eleraki 👋
+### Multi-Cloud & DevOps Engineer, experience in FinTech environments, specializing in cloud platforms, DevOps, IaC, AWS/Azure Python SDKs, and FinOps.☁️
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN_HANDLE)
+[![AWS Community Builder](https://img.shields.io/badge/AWS_Community_Builder-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://aws.amazon.com/developer/community/community-builders/)
+[![X / Twitter](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/YOUR_HANDLE)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
+
+</div>
+
+---
+
+### 🚀 What I'm Working On
+- 🔭 **Currently leading:** Enterprise multi-cloud infrastructure & CI/CD automation pipelines on **Azure**, **AWS**, and **GitHub Actions**.
+- 🌱 **Currently focusing on:** Cloud FinOps optimization, reusable GitHub composite actions, and scalable Kubernetes architectures.
+- 🛠️ **Building:** Custom Python CLI utilities and Infrastructure-as-Code (IaC) modules to streamline cloud operations.
+- 💬 **Ask me about:** Multi-cloud architecture, Terraform, GitHub Actions, Kubernetes, and FinOps practices.
+
+---
+
+### 🛠️ Tech Stack & Tooling
+
+**Cloud & Infrastructure**
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Microsoft Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+**Automation & Scripting**
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+---
+
+### 📊 Live GitHub Status & Activity
+
+<div align="center">
+
+<!-- GitHub Streak Stats -->
+<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+<br/>
+
+<!-- GitHub Stats & Top Languages -->
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
+</div>
+
+---
+
+### 🏆 Certifications & Recognition
+- 🏅 **AWS Community Builder**
+- 📜 **FinOps Certified Practitioner**
+- ☁️ **Microsoft Certified: DevOps Engineer Expert (AZ-400)**
+- 🌐 **Microsoft Certified: Azure Network Engineer Associate (AZ-700)**
+
+
+
+<!--
 ### Hi there 👋
 
 
@@ -5,7 +70,7 @@
 - 🌱 I’m currently digging deep into AWS SDK - Boto3, GCP + Terraform, Python .....
 - 👯 I’m looking to collaborate on DevOps | Automation Projects
 - 📫 How to reach me: https://www.linkedin.com/in/mohamed-el-eraki-8bb5111aa/, Mohamed-ibrahim2021@outlook.com
-
+-->
 
 
 <!--
